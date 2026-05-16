@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Microsoft Expands AI Features in Windows 11",
+    "description": "New AI powered productivity features are now rolling out globally.",
+    "category": "AI",
+    "date": "May 16, 2026",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop",
+    "link": "https://www.microsoft.com"
+  },
+  {
+    "title": "Cybersecurity Threats Continue To Rise Worldwide",
+    "description": "Experts warn businesses to improve account security and backup systems.",
+    "category": "Security",
+    "date": "May 15, 2026",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop",
+    "link": "https://www.redtrex.com.lk"
+  },
+  {
+    "title": "Next Generation Gaming Hardware Is Coming",
+    "description": "Major GPU manufacturers are preparing powerful next-gen products.",
+    "category": "Gaming",
+    "date": "May 14, 2026",
+    "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1200&auto=format&fit=crop",
+    "link": "https://www.nvidia.com"
+  }
+]
